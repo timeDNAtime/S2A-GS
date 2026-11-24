@@ -97,7 +97,7 @@ Please follow the original 3DGS installation instructions for the Gaussian raste
 
 ## Ceramic3D-General Core Set
 
-The repository includes the **Ceramic3D-General Core Set**, a 12-object ceramic image dataset captured with a consumer-grade mobile device under uncontrolled or weakly controlled indoor illumination.
+The repository includes the Ceramic3D-General Core Set, a 12-object ceramic image dataset captured with a consumer-grade smartphone under uncontrolled natural lighting conditions in both indoor and outdoor environments.
 
 The Core Set covers four dominant reconstruction challenges:
 
